@@ -11,6 +11,4 @@
 
 **𝚒𝚍𝚐𝚊𝚏.**  
 
-<sub>Claimed By Joecan</sub>
-
 </div>
