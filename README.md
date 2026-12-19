@@ -1,7 +1,6 @@
 <div align="center">
 
 # 𝚓𝚘𝚎𝚌𝚊𝚗
-`a ş k   h e r   ş e y i   a f f e d e r   m i`
 
 <br/>
 
@@ -11,7 +10,6 @@
 ---
 
 **𝚒𝚍𝚐𝚊𝚏.**  
-*𝚗𝚘𝚝𝚑𝚒𝚗𝚐 𝚝𝚘 𝚕𝚘𝚜𝚎.*
 
 <sub>Claimed By Joecan</sub>
 
